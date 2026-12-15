@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER push secrets)
+.env
+*.env
+!.env.example
+
+# Build outputs & logs
+dist/
+dist-ssr/
+*.log
+
+# OS / Editor files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
